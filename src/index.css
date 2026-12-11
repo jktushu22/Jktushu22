@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #172B45;
+  --color-warm-ivory: #F8F6F0;
+  --color-soft-beige: #D8C9B5;
+  --color-charcoal: #292929;
+  --color-muted-gold: #AD9672;
+  --color-accent-text: #6F5B3C;
+
+  --color-light-primary: #172B45;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EBF1FF;
+  --color-light-on-primary-container: #061C35;
+  --color-light-secondary: #685D4D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D8C9B5;
+  --color-light-on-secondary-container: #221A0E;
+  --color-light-tertiary: #6F5B3C;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FADFB6;
+  --color-light-on-tertiary-container: #261902;
+
+  --color-light-surface: #F8F6F0;
+  --color-light-surface-dim: #E4E2DD;
+  --color-light-surface-container-lowest: #FEFCF6;
+  --color-light-surface-container-low: #F3F1EB;
+  --color-light-surface-container: #EFECE4;
+  --color-light-surface-container-high: #E4E2DD;
+  --color-light-on-surface: #292929;
+  --color-light-on-surface-variant: #474743;
+  --color-light-outline: #777772;
+  --color-light-outline-variant: #D8C9B5;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-label: "Manrope", system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #cv-printable-area,
+  #cv-printable-area * {
+    visibility: visible;
+  }
+  #cv-printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    color: #172B45;
+    padding: 24px;
+  }
+}
